@@ -7,7 +7,7 @@ st.title("📰 News Category Classifier")
 st.write("Enter a news headline or text below to predict its category!")
 
 # Load data and train model quickly for the app
-df = pd.read_csv('bbc-text.csv')
+df = pd.read_csv('bbc_news_data.csv')
 vectorizer = TfidfVectorizer(stop_words='english', max_df=0.7)
 X_tfidf = vectorizer.fit_transform(df['text'])
 model = LogisticRegression()
